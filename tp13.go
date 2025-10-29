@@ -3,6 +3,7 @@ package main
 
 import "fmt"
 //ini merupaken tes saja
+// halo gess
 
 const NMAX int = 99
 
@@ -60,3 +61,4 @@ func cetakData(A tabInt, n int){
 	
 
 }
+
