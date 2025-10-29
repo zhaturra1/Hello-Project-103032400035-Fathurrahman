@@ -2,6 +2,7 @@ package main
 
 
 import "fmt"
+//ini merupaken tes saja
 
 const NMAX int = 99
 
@@ -57,4 +58,5 @@ func cetakData(A tabInt, n int){
 	fmt.Println()
 	
 	
+
 }
